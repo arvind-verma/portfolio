@@ -35,6 +35,7 @@ Senior Full Stack Developer with 15+ years of experience building SaaS platforms
 | 9 | [Spasation](#9-spasation--salon--spa-website) | WordPress Developer | WordPress, Elementor, Zenoti | [spasation.com](https://www.spasation.com/) |
 | 10 | [NYOMS](#10-nyoms--oral--maxillofacial-surgery-practice-website) | Full Stack Developer | WordPress | [nyomsurgeons.com](https://www.nyomsurgeons.com/) |
 | 11 | [SkillzPlanet](#11-skillzplanet--job-portal) | Full Stack Developer | Laravel, PHP, MySQL, Stripe, Twilio | [skillzplanet.com](https://skillzplanet.com/) |
+| 12 | [The Safelist Organizer](#12-the-safelist-organizer--retire-with-residuals) | PHP Developer | PHP, MySQL, JavaScript | [retirewithresiduals.com](https://retirewithresiduals.com/) |
 
 ---
 
@@ -278,6 +279,29 @@ A job portal that connects job seekers, businesses and recruitment agencies. Can
 - Subscription plans, Stripe payments and an in-app wallet with transaction history
 - Real-time chat between employers and candidates (Pusher), plus SMS notifications through Twilio
 - Social and LinkedIn login, and location-based search
+
+---
+
+## 12. The Safelist Organizer — Retire With Residuals
+
+**Role:** PHP Developer
+**Tech Stack:** PHP, MySQL, JavaScript, HTML, CSS
+**Live Link:** [https://retirewithresiduals.com/](https://retirewithresiduals.com/)
+
+A members-only web app for people who advertise through safelists, viral list builders and mailers. Many users belong to dozens of mailers and lose track of when each one allows them to send again. The Safelist Organizer keeps track of every mailer for them, tells them which ones are ready to use each day, and saves their email messages as reusable templates, so a daily mailing round takes minutes instead of hours.
+
+**Key features:**
+- Unlimited mailers per member, each with its own waiting period and reminders when it is available again
+- Daily tracking that remembers where the member left off and shows which mailings are still due
+- Email message templates, so messages do not need to be written from scratch each time
+- Credit Clicker, which logs into the member's Gmail, opens credit emails and clicks the links inside to collect credits automatically
+- Built-in link shortener with click tracking, so members can see which mailings perform best
+- Members area with registration, login and password reset
+- Centralized session handling that keeps members signed in while they are active, with a configurable session lifetime
+
+**Home Page**
+
+![The Safelist Organizer - Home Page](screenshots/safelist-organizer-home.jpg)
 
 ---
 
