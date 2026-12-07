@@ -34,6 +34,7 @@ Senior Full Stack Developer with 15+ years of experience building SaaS platforms
 | 8 | [BR Traders](#8-br-traders--used-car-dealership-website) | Full Stack Developer | React, TypeScript, Tailwind CSS, Node.js | [br-traders-ten.vercel.app](https://br-traders-ten.vercel.app/) |
 | 9 | [Spasation](#9-spasation--salon--spa-website) | WordPress Developer | WordPress, Elementor, Zenoti | [spasation.com](https://www.spasation.com/) |
 | 10 | [NYOMS](#10-nyoms--oral--maxillofacial-surgery-practice-website) | Full Stack Developer | WordPress | [nyomsurgeons.com](https://www.nyomsurgeons.com/) |
+| 11 | [SkillzPlanet](#11-skillzplanet--job-portal) | Full Stack Developer | Laravel, PHP, MySQL, Stripe, Twilio | [skillzplanet.com](https://skillzplanet.com/) |
 
 ---
 
@@ -256,6 +257,27 @@ A WordPress website for NYOMS (Steven R. Schwartz, DDS), an oral and maxillofaci
 **Home Page**
 
 ![NYOMS - Home Page](screenshots/nyoms-hero.jpg)
+
+---
+
+## 11. SkillzPlanet — Job Portal
+
+**Role:** Full Stack Developer
+**Tech Stack:** Laravel, PHP, MySQL, Bootstrap, Stripe, Twilio, Pusher, Laravel Socialite
+**Live Link:** [https://skillzplanet.com/](https://skillzplanet.com/)
+
+A job portal that connects job seekers, businesses and recruitment agencies. Candidates build a work profile and apply for jobs, and employers post jobs, review applicants and move them through a full hiring process, from shortlisting and interviews to signed contracts and invoices.
+
+**Key features:**
+- Job posting, job search and applications, with job invitations sent directly to candidates
+- Hiring pipeline with shortlisting, interview scheduling and custom hire stages
+- Candidate work profiles with experience, education, skills and endorsements, plus profile vetting and reference checks
+- Separate dashboards for candidates, businesses, agencies and admins
+- Gigs: candidates can offer short tasks and businesses can request them
+- Contract templates with signature fields, and PDF contracts and invoices generated automatically
+- Subscription plans, Stripe payments and an in-app wallet with transaction history
+- Real-time chat between employers and candidates (Pusher), plus SMS notifications through Twilio
+- Social and LinkedIn login, and location-based search
 
 ---
 
