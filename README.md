@@ -6,6 +6,20 @@ Senior Full Stack Developer with 15+ years of experience building SaaS platforms
 
 ---
 
+## Certifications
+
+| Certification | Issued by | Issued | Verify |
+|---------------|-----------|--------|--------|
+| Building with the Claude API | Claude Academy (Anthropic) | December 6, 2026 | [Verify badge](https://academy.claude.com/verify/30e01bd6c4251b0038450c2d6e256788) |
+| Claude 101 | Claude Academy (Anthropic) | December 6, 2026 | [Verify badge](https://academy.claude.com/verify/5ffdf157fc3bd702aa239be419b524f4) |
+
+<p>
+  <a href="https://academy.claude.com/verify/30e01bd6c4251b0038450c2d6e256788"><img src="certificates/claude-academy-building-with-the-claude-api.jpg" alt="Claude Academy badge: Building with the Claude API" width="380"></a>
+  <a href="https://academy.claude.com/verify/5ffdf157fc3bd702aa239be419b524f4"><img src="certificates/claude-academy-claude-101.jpg" alt="Claude Academy badge: Claude 101" width="380"></a>
+</p>
+
+---
+
 ## Projects
 
 | # | Project | Role | Tech Stack | Live Link |
